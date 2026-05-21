@@ -23,6 +23,5 @@ fi
 
 echo "peepee poopoo"
 
-echo "Parsing complete for $input_file."
 pihole restartdns
 exit
